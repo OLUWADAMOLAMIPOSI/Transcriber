@@ -34,8 +34,7 @@ function encodeWav(samples: Float32Array, sampleRate: number): ArrayBuffer {
 }
 
 const TARGET_RATE = 8000;
-const CHUNK_SECONDS = 1200;
-
+const CHUNK_SECONDS = 240;
 export async function splitAudio(file: File): Promise<File[]> {
   const Ctx =
     window.AudioContext ||

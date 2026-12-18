@@ -5,7 +5,7 @@ import { parseEaf, formatTime, type EafResult } from "@/lib/eaf";
 import { splitAudio } from "@/lib/wav";
 
 const MAX_BYTES = 25 * 1024 * 1024;
-const SPLIT_ABOVE = 20 * 1024 * 1024;
+const SPLIT_ABOVE = 3.5 * 1024 * 1024;
 const AUDIO_EXTENSIONS = ["wav", "mp3", "m4a", "mp4", "mpeg", "mpga", "ogg", "webm", "flac"];
 
 function getExtension(name: string): string {
