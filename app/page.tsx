@@ -162,9 +162,7 @@ export default function Home() {
     <main className="page">
       <h1 className="title">Transcriber</h1>
       <p className="subtitle">
-        Upload a recording and get every spoken word written out in letters. You can also open an ELAN .eaf
-        file to read its annotations as text.
-      </p>
+        Upload a recording and get every spoken word written out in letters.   </p>
 
       <form className="card" onSubmit={handleSubmit}>
         <div className="field">
